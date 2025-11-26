@@ -2,4 +2,4 @@
 
 - Endpoint: `POST /v1/payments/create`
 - Required fields: `amount`, `currency`
-- Notes: VAT is not part of the request yet.
+- Notes: VAT is required for EU customers but the billing flow doc still needs an update.
